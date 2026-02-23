@@ -5,8 +5,8 @@ import { SurveyForm } from './components/SurveyForm';
 import { SurveyCard, Survey } from './components/SurveyCard';
 import { Waves, TrendingUp, Loader2, AlertTriangle } from 'lucide-react';
 import { toast, Toaster } from 'sonner';
-import streamImage1 from 'figma:asset/0dab15a335e312c021d8e498646c75cb7b35fd42.png';
-import streamImage2 from 'figma:asset/2564c8c66c434ac3549976f8a9ce44e8964dde6b.png';
+import streamImage1 from '../assets/0dab15a335e312c021d8e498646c75cb7b35fd42.png';
+import streamImage2 from '../assets/2564c8c66c434ac3549976f8a9ce44e8964dde6b.png';
 
 export default function App() {
   const [surveys, setSurveys] = useState<Survey[]>([]);
